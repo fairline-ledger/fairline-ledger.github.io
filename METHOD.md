@@ -32,7 +32,7 @@ The record stays public in all three cases.
 
 ## Start
 
-The record began while this repository was still private, to test the uploads, and was opened to everyone a few days later. Nothing from those days was changed or left out. The Activity page shows when each update arrived.
+The record began on 31 December 2026. The repository was private for less than two hours that day, while the uploads were tested. No signal had been sealed when it was opened to everyone.
 
 ## Earlier trial
 

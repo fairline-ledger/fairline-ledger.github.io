@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fairline Ledger</title>
+<meta name="description" content="A public record of football price signals. Before a match you see only a fingerprint. Once it ends, the signal is opened, won or lost.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23235c43'/%3E%3Cpath d='M5 20h22' stroke='white' stroke-width='3'/%3E%3Ccircle cx='20' cy='11' r='4.5' fill='white'/%3E%3C/svg%3E">
+<style>:root{color-scheme:light dark;--bg:light-dark(#fff,#151412);--ink:light-dark(#191816,#eeebe5);--mut:light-dark(#66625a,#a9a49a);--line:light-dark(#dfdbd4,#36332f);--go:light-dark(#235c43,#86bb9b);--no:light-dark(#a3402f,#e39080);--tan:light-dark(#86592f,#cf9d6c)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-wrap:break-word}.nums dt,.sig .r,.sig i,figcaption b{font-variant-numeric:tabular-nums}
+.fl{max-width:820px;margin:0 auto;padding:28px 20px 56px}.fl h1,.fl h2,.fl p,.fl ol,.fl ul,.fl dl,.fl dd,.fl figure{margin:0}.fl a{color:inherit;text-underline-offset:3px}.fl :focus-visible{outline:3px solid var(--tan);outline-offset:2px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;letter-spacing:-.01em}.brand svg{width:30px;height:22px;flex:none}
+.fl h1{font-size:clamp(30px,6.6vw,46px);line-height:1.14;letter-spacing:-.03em;margin:34px 0 14px;max-width:17ch;text-wrap:balance}.lead{font-size:18px;max-width:54ch}.fl h2{font-size:22px;letter-spacing:-.015em;margin:52px 0 6px}
+figure{margin-top:38px!important}figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:15px;color:var(--mut)}figcaption b{font-size:30px;letter-spacing:-.02em;color:var(--ink);line-height:1.1}
+.plot{position:relative;height:190px;margin-top:10px}.plot svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.plot span{position:absolute;right:0;font-size:13.5px;line-height:1;color:var(--go);margin-top:8px}.plot span.up{margin-top:0;transform:translateY(calc(-100% - 8px))}
+.nums{display:grid;grid-template-columns:repeat(2,1fr);gap:24px 20px;margin:34px 0 0!important}.nums dt{font-size:27px;font-weight:700;letter-spacing:-.02em;line-height:1.2}.nums dd{font-size:14.5px;color:var(--mut);line-height:1.45;margin-top:3px!important}.nums>div{display:flex;flex-direction:column}
+.sig{list-style:none;padding:0;margin-top:12px!important}.sig>li{border-top:1px solid var(--line)}.sig>li:last-child{border-bottom:1px solid var(--line)}
+.row,.sig summary{display:grid;grid-template-columns:28px 1fr auto;gap:10px;padding:13px 0;align-items:baseline}.sig summary{cursor:pointer;list-style:none}.sig summary::-webkit-details-marker{display:none}.row i,.sig summary i{font-style:normal;color:var(--mut);font-size:14px}
+.sig small{display:block;font-size:14px;color:var(--mut);line-height:1.45}.sig .r{text-align:right;font-weight:700}.sig .r small{font-weight:400}.sig small.won{color:var(--go)}.sig small.lost{color:var(--no)}
+.sig dl{display:grid;grid-template-columns:9.4em 1fr;gap:4px 12px;padding:2px 0 18px;font-size:14.5px}.sig dt{color:var(--mut)}.sig dd{overflow-wrap:anywhere}code{font:13px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.what{max-width:62ch;margin-top:8px!important}.how{padding-left:22px;display:grid;gap:6px;margin-top:8px!important}.files{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:8px!important}.note{font-size:14px;color:var(--mut);margin-top:12px!important}.foot{margin-top:44px!important;border-top:1px solid var(--line);padding-top:16px;font-size:14px;color:var(--mut)}
+@media(min-width:720px){.row,.sig summary{grid-template-columns:44px 1fr auto;gap:12px}.sig dl{padding-left:56px;grid-template-columns:auto 1fr;gap:4px 18px}.fl{padding:44px 28px 80px}.nums{grid-template-columns:repeat(4,1fr)}.plot{height:230px}}</style>
+</head>
+<body>
+<main class="fl" lang="en"><div class="brand"><svg viewBox="0 0 30 22" aria-hidden="true"><path d="M1 14h28" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="20" cy="6.5" r="4.5" fill="currentColor"/></svg>Fairline Ledger</div><h1>Sealed before kick-off. Opened after the match.</h1><p class="lead">A public record of football price signals. Before a match you see only a fingerprint. Once it ends, the signal is opened, won or lost.</p>
+<figure><figcaption>Hits above or below break-even<b></b></figcaption><div class="plot"><svg viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100H1000" stroke="var(--go)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><span style="top:50%">break-even</span></div></figure><p class="note">No opened signals yet.</p>
+<dl class="nums"><div><dt>0</dt><dd>hits, 0.0 needed to break even</dd></div><div><dt>—</dt><dd>against the price just before kick-off (0 checked)</dd></div><div><dt>0 / 100</dt><dd>signals collected for the first review</dd></div><div><dt>0</dt><dd>days missed since 31 Dec 2026</dd></div></dl>
+<h2>What a signal is</h2><p class="what">One bookmaker&#x27;s price on a match result that is at least 1% better than the fair price in sharper markets. If those markets disagree, there is no signal. Many days have none.</p>
+<h2>Check it yourself</h2><ol class="how"><li>Download this repository and run verify.py. It needs only Python.</li><li>It rebuilds every fingerprint, follows the chain and recounts the score.</li><li>Compare the times with the Activity page of the repository. GitHub records when each update arrived.</li></ol>
+<h2>Files</h2><ul class="files"><li><a href="ledger/2026-12.jsonl">ledger 2026-12</a></li><li><a href="METHOD.md">method and fixed rules</a></li><li><a href="verify.py">verify.py</a></li><li><a href="archive/2026-autumn.jsonl">earlier trial, autumn 2026</a></li></ul>
+<p class="foot">18+. No guarantees. Information only, not betting advice. Past results do not predict future results. Not for residents of South Korea. Updated 31 Dec 2026, 10:11 UTC.</p></main>
+</body>
+</html>

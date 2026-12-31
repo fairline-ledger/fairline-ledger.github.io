@@ -1,0 +1,15 @@
+{
+ "rule": "S83163",
+ "since": "2026-12-31",
+ "target": 100,
+ "sealed": 0,
+ "opened": 0,
+ "waiting": 0,
+ "counted": 0,
+ "hits": 0,
+ "needed": 0.0,
+ "edge": null,
+ "edge_n": 0,
+ "gaps": 0,
+ "not_counted": 0
+}
